@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Study Buddy helps students understand topics and plan revision." />
+  <title>AI Study Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="logo">✦</div>
+      <div><p class="eyebrow">YOUR PERSONAL LEARNING SPACE</p><h1>AI Study Buddy</h1></div>
+      <span class="badge">STUDY SMART</span>
+    </header>
+
+    <section class="intro">
+      <p class="tag">LEARN • PLAN • GROW</p>
+      <h2>Make studying feel<br /><span>less complicated.</span></h2>
+      <p class="sub">Understand difficult topics and turn your study goals into a clear revision plan.</p>
+    </section>
+
+    <section class="card">
+      <div class="tabs" role="tablist" aria-label="Study tools">
+        <button class="tab active" data-mode="explain" role="tab" aria-selected="true">Explain a topic</button>
+        <button class="tab" data-mode="plan" role="tab" aria-selected="false">Make a study plan</button>
+      </div>
+      <label for="question" id="promptLabel">What topic would you like explained?</label>
+      <textarea id="question" maxlength="2000" placeholder="Example: Explain the 4 functions of management in simple words..."></textarea>
+      <div class="row">
+        <span id="counter">0 / 2000</span>
+        <button id="submitBtn" class="primary">Generate answer <span>→</span></button>
+      </div>
+      <p class="hint">Tip: Be specific to get a more useful response.</p>
+    </section>
+
+    <section class="result card" id="result" aria-live="polite" hidden>
+      <div class="result-head"><h3>Your study response</h3><button id="copyBtn" class="copy">Copy</button></div>
+      <p id="status" class="status"></p>
+      <div id="answer" class="answer"></div>
+    </section>
+
+    <footer><span>AI STUDY BUDDY</span><span>Built to support better learning ✦</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
